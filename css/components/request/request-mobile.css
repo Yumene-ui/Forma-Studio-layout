@@ -1,0 +1,9 @@
+@media (max-width: 1300px) {}
+
+@media (max-width: 740px) {
+  .request-inner__form {
+    padding: 85px 0;
+  }
+}
+
+@media (max-width: 540px) {}

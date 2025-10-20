@@ -1,0 +1,31 @@
+
+@media (max-width: 1300px) {
+  .catalog-content {
+    display: block;
+  }
+  .catalog-content img {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 1040px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 740px) {
+  .catalog-content {
+    margin-bottom: 50px;
+  }
+}
+
+@media (max-width: 540px) {
+  .catalog-form__btn {
+    max-width: none;
+  }
+  .gallery {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

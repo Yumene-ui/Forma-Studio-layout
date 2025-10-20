@@ -1,0 +1,32 @@
+@media (max-width: 1300px) {
+  .steps {
+    display: block;
+  }
+
+  .steps-list {
+    padding-bottom: 49px;
+  }
+}
+
+
+@media (max-width: 740px) {
+  .steps {
+    padding: 50px 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .steps-item {
+    padding-left: 37px;
+    padding-bottom: 20px;
+  }
+  .steps-item::before {
+    width: 20px;
+    height: 20px;
+    font-size: 12px;    
+  }
+  .steps-item::after {
+    left: 10px;
+    top: 28px;
+  }
+}

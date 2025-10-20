@@ -1,0 +1,32 @@
+.services {
+  background: #171717;
+  color: #f5f5f5;
+}
+
+.service-title {}
+
+.services-list {
+  border-top: 1px solid #f5f5f5;
+}
+
+.services-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid #f5f5f5;
+  padding-right: 44px;
+}
+
+.services-item__title {
+  font-weight: 300;
+  font-size: 28px;
+  text-transform: uppercase;
+  line-height: 1.17;
+}
+
+.services-item__text {
+  max-width: 800px;
+  width: 100%;
+}
